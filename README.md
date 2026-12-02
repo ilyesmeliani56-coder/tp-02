@@ -28,4 +28,4 @@ plt.bar(data['Date'], data['Precipitation'])
 plt.xlabel("Date")
 plt.ylabel("Précipitation (mm)")
 plt.title("Précipitations enregistrées")
-plt.show()# tp-02
+plt.show()
